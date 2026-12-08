@@ -66,6 +66,7 @@ Free and open source components you plug into your AI agent's workflow - skills 
 - [CD Security's AUDIT-PREP](https://github.com/CDSecurity/cdsecurity-skills) - Eight-phase parallel Solidity pre-audit checker that runs inside Claude Code to surface hygiene issues, missing tests, and documentation gaps before formal review.
 - [DarkNavy Exploit Investigator](https://github.com/DarkNavySecurity/web3-skills/tree/main/exploit-investigator) - Multi-agent on-chain exploit investigation skill with analyst-validator debate loop, root-cause analysis, and Foundry PoC generation across EVM-compatible chains.
 - [Cholakov's Foundry PoC Mainnet Fork](https://github.com/cholakovvv/foundry-poc-mainnet-fork) - Skill for writing end-to-end Foundry PoC tests that reproduce smart contract vulnerabilities against real deployed protocols on mainnet forks across EVM chains.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed MCP server (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519) and Agent Skill (`SKILL.md`) providing paid KYT crypto address risk screening (`tron_usdt`, `eth`, `btc`) and spend-only commerce with zero crypto-withdrawal endpoints.
 
 ## AI-Powered On-Chain Monitoring
 

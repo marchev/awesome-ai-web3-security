@@ -66,6 +66,7 @@ Free and open source components you plug into your AI agent's workflow - skills 
 - [CD Security's AUDIT-PREP](https://github.com/CDSecurity/cdsecurity-skills) - Eight-phase parallel Solidity pre-audit checker that runs inside Claude Code to surface hygiene issues, missing tests, and documentation gaps before formal review.
 - [DarkNavy Exploit Investigator](https://github.com/DarkNavySecurity/web3-skills/tree/main/exploit-investigator) - Multi-agent on-chain exploit investigation skill with analyst-validator debate loop, root-cause analysis, and Foundry PoC generation across EVM-compatible chains.
 - [Cholakov's Foundry PoC Mainnet Fork](https://github.com/cholakovvv/foundry-poc-mainnet-fork) - Skill for writing end-to-end Foundry PoC tests that reproduce smart contract vulnerabilities against real deployed protocols on mainnet forks across EVM chains.
+- [OLEG x402 Web3 & Smart Contract Audit API](https://x402.fored.id) - Pay-per-call HTTP 402 (Base USDC) & MCP static auditors including Solidity flashloan/MEV, access-control/upgradeability, tokenomics, and DeFi security checks with free `/api/sample/*` presets ([docs](https://fored.id/audit)).
 
 ## AI-Powered On-Chain Monitoring
 

@@ -53,6 +53,7 @@ Tools that find vulnerabilities in smart contracts using AI. You point them at c
 
 Free and open source components you plug into your AI agent's workflow - skills that augment reasoning, data connectors, tool bridges, spec generators, and training frameworks. These don't orchestrate finding bugs on their own but make your auditing agent smarter.
 
+- [BaseGuard x402 Oracle](https://github.com/m-yusufuysal/x402) - Open-source x402 v2 & MCP server (`https://baseguard.xyz/mcp`, `npx -y @baseguard1324/x402-oracle`) giving AI trading and security agents deterministic Base & Solana token/SPL risk audits, EIP-1967 proxy inspection, pre-sign tx drainer firewall, and Ed25519-attested outputs.
 - [Trail of Bits Skills](https://github.com/trailofbits/skills) - Plugin marketplace for Claude Code and Codex with 35 plugins spanning smart contract security (6-blockchain vulnerability scanning, entry-point analysis), code auditing (differential review, variant analysis), reverse engineering, and more.
 - [Claudit](https://github.com/marchev/claudit) - MCP server for searching Solodit's 20K+ smart contract security findings with rich filtering. Integrates with Claude Code, Codex CLI, and Cursor.
 - [Grimoire](https://github.com/JoranHonig/grimoire) - Security research toolkit for Claude Code that amplifies auditor skill with librarian (reference lookup), cartography (codebase mapping), scribe (detection module distillation), and automated PoC generation.

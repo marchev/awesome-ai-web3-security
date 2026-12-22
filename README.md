@@ -51,6 +51,7 @@ Tools that find vulnerabilities in smart contracts using AI. You point them at c
 
 ## AI Agent Toolkit
 
+- [TxGuard](https://github.com/idioma/txguard) (MCP / API) - Pre-sign transaction, EIP-712 signature, and token honeypot firewall for AI agent wallets across 10 EVM chains and Solana; simulates live `eth_simulateV1` asset deltas, unwraps Multicall3/Safe MultiSend/ERC-7579/Universal Router batches, and runs same-block sell-back honeypot checks. Hosted MCP & REST API at https://txguard.aiutino-sfida.workers.dev.
 Free and open source components you plug into your AI agent's workflow - skills that augment reasoning, data connectors, tool bridges, spec generators, and training frameworks. These don't orchestrate finding bugs on their own but make your auditing agent smarter.
 
 - [Trail of Bits Skills](https://github.com/trailofbits/skills) - Plugin marketplace for Claude Code and Codex with 35 plugins spanning smart contract security (6-blockchain vulnerability scanning, entry-point analysis), code auditing (differential review, variant analysis), reverse engineering, and more.
